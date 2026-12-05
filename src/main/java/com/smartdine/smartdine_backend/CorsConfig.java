@@ -18,6 +18,8 @@ public class CorsConfig {
                         .allowedOrigins(
                             "https://smartdine-frontend-rho.vercel.app",
                             "https://smartdine-frontend-git-main-bhuvaneswari90194s-projects.vercel.app",
+                             "https://smartdine-frontend-gamma.vercel.app",
+                            "https://smartdine-frontend-69c65sgsv-prudhviraj0593s-projects.vercel.app",
                             "https://smartdine-frontend-qxjudv9ug-bhuvaneswari90194s-projects.vercel.app"
                         )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")

@@ -8,7 +8,10 @@ import java.util.List;
 @RequestMapping("/api/orders")
 @CrossOrigin(origins = {
     "http://localhost:5173",
-    "http://localhost:5174"
+    "http://localhost:5174",
+    "https://smartdine-frontend-gvmy69u8z-bhuvaneswari90194s-projects.vercel.app",
+    "https://smartdine-frontend-gamma.vercel.app",
+    "https://smartdine-frontend-69c65sgsv-prudhviraj0593s-projects.vercel.app"
 })
 public class OrderController {
 
